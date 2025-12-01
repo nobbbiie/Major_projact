@@ -1,0 +1,16 @@
+domain,q1,q2,q3,q4,q5,level
+web_dev,1,1,0,0,0,0
+web_dev,2,2,0,1,0,1
+web_dev,3,3,1,1,0,1
+web_dev,4,4,1,1,1,2
+web_dev,5,5,1,1,1,3
+data_science,1,2,0,0,0,0
+data_science,2,3,0,1,0,1
+data_science,3,3,1,1,0,1
+data_science,4,4,1,1,1,2
+data_science,5,5,1,1,1,3
+ai_ml,1,1,0,0,0,0
+ai_ml,2,2,0,1,0,1
+ai_ml,3,3,1,1,0,1
+ai_ml,4,4,1,1,1,2
+ai_ml,5,5,1,1,1,3
